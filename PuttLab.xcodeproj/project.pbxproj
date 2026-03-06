@@ -112,6 +112,8 @@
 			);
 			name = PuttLab;
 			packageProductDependencies = (
+				26C9161D2F4E70190012DDB9 /* PuttLabCore */,
+				26C9161E2F4E70190012DDB9 /* PuttLabVision */,
 			);
 			productName = PuttLab;
 			productReference = 26C915ED2F4E6FF70012DDB9 /* PuttLab.app */;
@@ -195,6 +197,9 @@
 			);
 			mainGroup = 26C915E42F4E6FF70012DDB9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				26C9161C2F4E70190012DDB9 /* XCLocalSwiftPackageReference "../puttlab_ios_starter/PuttLabKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 26C915EE2F4E6FF70012DDB9 /* Products */;
 			projectDirPath = "";
@@ -400,6 +405,7 @@
 				DEVELOPMENT_TEAM = FJX6S56WN9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "PuttLab needs camera access to track your putting stroke.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -413,10 +419,9 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.puttlab.PuttLab;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -432,6 +437,7 @@
 				DEVELOPMENT_TEAM = FJX6S56WN9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "PuttLab needs camera access to track your putting stroke.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -445,10 +451,9 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.puttlab.PuttLab;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -469,7 +474,7 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PuttLab.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PuttLab";
@@ -491,7 +496,7 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PuttLab.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PuttLab";
@@ -511,7 +516,7 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = PuttLab;
@@ -531,7 +536,7 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = PuttLab;
@@ -578,6 +583,24 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		26C9161C2F4E70190012DDB9 /* XCLocalSwiftPackageReference "../puttlab_ios_starter/PuttLabKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../puttlab_ios_starter/PuttLabKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		26C9161D2F4E70190012DDB9 /* PuttLabCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PuttLabCore;
+		};
+		26C9161E2F4E70190012DDB9 /* PuttLabVision */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PuttLabVision;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 26C915E52F4E6FF70012DDB9 /* Project object */;
 }
